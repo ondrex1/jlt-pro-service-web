@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { services, contacts, PHONE_HREF, TRANSPORT_PER_KM } from "@/lib/data";
+import CallButton from "@/components/CallButton";
+import { services, contacts, TRANSPORT_PER_KM } from "@/lib/data";
 
 const fmt = (n) => n.toLocaleString("cs-CZ");
 
@@ -102,9 +103,7 @@ export default function Calculator() {
               <b>{fmt(total)} Kč</b>
             </p>
             <div className="calc__cta">
-              <a className="btn btn--primary" href={PHONE_HREF}>
-                Zavolat a domluvit termín
-              </a>
+              <CallButton className="btn btn--primary" label="Zavolat a domluvit termín" deskLabel="Domluvit termín" />
               <a className="btn btn--ghost" href={mail}>
                 Poslat poptávku e-mailem
               </a>

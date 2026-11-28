@@ -2,6 +2,8 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import Calculator from "@/components/Calculator";
+import CarCare from "@/components/CarCare";
+import Upholstery from "@/components/Upholstery";
 import CallBar from "@/components/CallBar";
 import Logo from "@/components/Logo";
 import { contacts, PHONE, PHONE_HREF } from "@/lib/data";
@@ -9,16 +11,18 @@ import { contacts, PHONE, PHONE_HREF } from "@/lib/data";
 export default function Home() {
   return (
     <>
-      <a className="skip" href="#cenik">
-        Přeskočit na ceník
+      <a className="skip" href="#sluzby">
+        Přeskočit na služby
       </a>
       <Header />
 
       <main>
         <Hero />
 
+        <CarCare />
         <Services />
         <Calculator />
+        <Upholstery />
 
         <section className="section wrap" id="postup">
           <div className="process">
@@ -30,15 +34,15 @@ export default function Home() {
               <ol className="steps">
                 <li>
                   <h3>Zavoláte nebo napíšete</h3>
-                  <p>Řeknete nám, co potřebujete uklidit, kde a přibližně jak velký prostor to je.</p>
+                  <p>Řeknete nám, co potřebujete uklidit nebo vyčistit a kde.</p>
                 </li>
                 <li>
                   <h3>Domluvíme rozsah a termín</h3>
-                  <p>Odhadneme počet hodin a cenu včetně dopravy, abyste věděli, s čím počítat.</p>
+                  <p>Řekneme vám cenu včetně dopravy předem, abyste věděli, s čím počítat.</p>
                 </li>
                 <li>
                   <h3>Přijedeme a uklidíme</h3>
-                  <p>V domluvený čas. Platíte za skutečně odpracované hodiny.</p>
+                  <p>V domluvený čas. U úklidu platíte za skutečně odpracované hodiny, u aut a tepování podle ceníku.</p>
                 </li>
               </ol>
             </div>
@@ -49,13 +53,17 @@ export default function Home() {
           <div className="wrap">
             <div className="contact__top">
               <div>
-                <h2>Domluvte si úklid</h2>
+                <p className="eyebrow">Kontakt</p>
+                <h2>Domluvte si termín</h2>
                 <a className="contact__big" href={PHONE_HREF}>
                   {PHONE}
                 </a>
                 <p className="contact__lead">
-                  Zavolejte, nebo nám napište, co potřebujete uklidit. Ozveme se s odhadem hodin a ceny.
+                  Zavolejte, nebo nám napište, co potřebujete. Ozveme se s cenou a volným termínem.
                 </p>
+                <a className="btn btn--light" href={`mailto:${contacts[0].email}`}>
+                  Napsat e-mail
+                </a>
               </div>
             </div>
 

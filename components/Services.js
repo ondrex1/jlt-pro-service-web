@@ -24,7 +24,10 @@ export default function Services() {
   return (
     <section className="section wrap" id="cenik">
       <div className="section__head">
-        <h2>Služby a ceník</h2>
+        <div>
+          <p className="eyebrow">Domácnost</p>
+          <h2>Úklid domácností</h2>
+        </div>
         <p>Ceny jsou za jednu hodinu práce. Kolik hodin úklid zabere, odhadneme předem po telefonu nebo při prohlídce.</p>
       </div>
 

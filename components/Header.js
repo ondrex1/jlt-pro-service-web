@@ -2,12 +2,13 @@
 
 import { useEffect, useState } from "react";
 import Logo from "@/components/Logo";
-import { PHONE, PHONE_HREF } from "@/lib/data";
+import CallButton from "@/components/CallButton";
+import { PHONE } from "@/lib/data";
 
 const links = [
-  { href: "#cenik", label: "Služby a ceník" },
-  { href: "#kalkulacka", label: "Kalkulačka" },
-  { href: "#postup", label: "Jak to probíhá" },
+  { href: "#auto", label: "Interiér auta" },
+  { href: "#cenik", label: "Úklid" },
+  { href: "#tepovani", label: "Tepování" },
   { href: "#kontakt", label: "Kontakt" },
 ];
 
@@ -62,9 +63,7 @@ export default function Header() {
           ))}
         </nav>
 
-        <a className="top__tel" href={PHONE_HREF}>
-          {PHONE}
-        </a>
+        <CallButton className="top__tel" label={PHONE} />
 
         <button
           className="burger"

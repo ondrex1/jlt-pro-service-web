@@ -11,12 +11,12 @@ const jost = Jost({
 export const metadata = {
   // doména odvozená z firemních e-mailů – případně upravit
   metadataBase: new URL("https://www.jltproservice.cz"),
-  title: "JLT ProService – úklid domácností, mytí oken, úklid po rekonstrukci",
+  title: "JLT ProService – úklid domácností, čištění interiéru aut, tepování koberců a sedaček",
   description:
-    "Úklidová firma z Nového Strašecí. Pravidelný a generální úklid, mytí oken a žaluzií, úklid po rekonstrukci a malování. Ceny od 260 Kč za hodinu. Volejte +420 724 826 601.",
+    "Úklid a čištění z Nového Strašecí. Úklid domácností od 260 Kč/h, čištění interiéru auta od 1 300 Kč, tepování koberců, sedaček a čalounění. Volejte +420 724 826 601.",
   openGraph: {
     title: "JLT ProService – úklidová firma",
-    description: "Pravidelný úklid, mytí oken, úklid po rekonstrukci. Ceny vidíte předem.",
+    description: "Úklid domácností, čištění interiéru aut, tepování koberců a sedaček. Ceny vidíte předem.",
     type: "website",
     locale: "cs_CZ",
     images: ["/img/uvod.jpg"],
@@ -24,14 +24,14 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: "#EDF4FC",
+  themeColor: "#FFFFFF",
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: "JLT ProService s.r.o.",
-  description: "Úklidová firma – pravidelný a generální úklid, mytí oken, úklid po rekonstrukci.",
+  description: "Úklid domácností, mytí oken, úklid po rekonstrukci, čištění interiéru aut, tepování koberců a sedaček.",
   telephone: "+420724826601",
   email: "jitka.urbanova@jltproservice.cz",
   address: {
@@ -41,7 +41,7 @@ const jsonLd = {
     addressLocality: "Nové Strašecí",
     addressCountry: "CZ",
   },
-  priceRange: "260–450 Kč/h",
+  priceRange: "60–3 500 Kč",
 };
 
 export default function RootLayout({ children }) {
